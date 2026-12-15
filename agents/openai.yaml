@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求协作窗口"
+  short_description: "按职责建立协作窗口，跟进派工、版本和验收，压缩后恢复分工与进度"
+  default_prompt: "使用 $coordinate-work-windows 统筹这个需求，按本期范围创建协作窗口并确认分工，先让成员待命。"
